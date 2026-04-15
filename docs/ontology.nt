@@ -1,0 +1,350 @@
+<http://www.example.org/mdro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.example.org/mdro> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical Devices and Risks Ontology (MDRO) for EUDAMED high-risk devices."@en .
+<http://www.example.org/mdro> <http://www.w3.org/2000/01/rdf-schema#label> "MDRO Ontology"@en .
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/mdro#hasManufacturer
+<http://www.example.org/mdro#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdro#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdro#MedicalDevice> .
+<http://www.example.org/mdro#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdro#Manufacturer> .
+<http://www.example.org/mdro#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer"@en .
+# 
+# http://www.example.org/mdro#involvesDevice
+<http://www.example.org/mdro#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdro#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdro#Incident> .
+<http://www.example.org/mdro#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdro#MedicalDevice> .
+<http://www.example.org/mdro#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#label> "involves device"@en .
+# 
+# http://www.example.org/mdro#isClassifiedAs
+<http://www.example.org/mdro#isClassifiedAs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdro#isClassifiedAs> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdro#MedicalDevice> .
+<http://www.example.org/mdro#isClassifiedAs> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdro#RiskClass> .
+<http://www.example.org/mdro#isClassifiedAs> <http://www.w3.org/2000/01/rdf-schema#label> "is classified as"@en .
+# 
+# http://www.example.org/mdro#resultsInFSCA
+<http://www.example.org/mdro#resultsInFSCA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdro#resultsInFSCA> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdro#Incident> .
+<http://www.example.org/mdro#resultsInFSCA> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdro#FSCA> .
+<http://www.example.org/mdro#resultsInFSCA> <http://www.w3.org/2000/01/rdf-schema#label> "results in FSCA"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/identifier
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#label> "identifier"@en .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://purl.org/dc/terms/title> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdro#MedicalDevice> .
+<http://purl.org/dc/terms/title> <http://www.w3.org/2000/01/rdf-schema#label> "title"@en .
+# 
+# http://schema.org/addressCountry
+<http://schema.org/addressCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://schema.org/addressCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdro#Manufacturer> .
+<http://schema.org/addressCountry> <http://www.w3.org/2000/01/rdf-schema#label> "country"@en .
+# 
+# http://schema.org/name
+<http://schema.org/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdro#Manufacturer> .
+<http://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#label> "name"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://schema.org/Organization
+<http://schema.org/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://schema.org/Organization> <http://www.w3.org/2002/07/owl#equivalentClass> <http://www.example.org/mdro#Manufacturer> .
+# 
+# http://www.example.org/mdro#ActiveDevice
+<http://www.example.org/mdro#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#MedicalDevice> .
+<http://www.example.org/mdro#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Device whose operation depends on a source of energy other than that generated by the human body."@en .
+<http://www.example.org/mdro#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device"@en .
+# 
+# http://www.example.org/mdro#ClassI
+<http://www.example.org/mdro#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#ClassI> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#RiskClass> .
+<http://www.example.org/mdro#ClassI> <http://www.w3.org/2000/01/rdf-schema#label> "Class I"@en .
+# 
+# http://www.example.org/mdro#ClassIII
+<http://www.example.org/mdro#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#ClassIII> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#RiskClass> .
+<http://www.example.org/mdro#ClassIII> <http://www.w3.org/2000/01/rdf-schema#label> "Class III"@en .
+# 
+# http://www.example.org/mdro#ClassIIa
+<http://www.example.org/mdro#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#RiskClass> .
+<http://www.example.org/mdro#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIa"@en .
+# 
+# http://www.example.org/mdro#ClassIIb
+<http://www.example.org/mdro#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#RiskClass> .
+<http://www.example.org/mdro#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIb"@en .
+# 
+# http://www.example.org/mdro#EuropeanManufacturer
+<http://www.example.org/mdro#EuropeanManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#EuropeanManufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#Manufacturer> .
+<http://www.example.org/mdro#EuropeanManufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer established within the European Union."@en .
+<http://www.example.org/mdro#EuropeanManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "European Manufacturer"@en .
+# 
+# http://www.example.org/mdro#FSCA
+<http://www.example.org/mdro#FSCA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#FSCA> <http://www.w3.org/2000/01/rdf-schema#comment> "Action taken by a manufacturer to reduce a risk of a serious incident."@en .
+<http://www.example.org/mdro#FSCA> <http://www.w3.org/2000/01/rdf-schema#label> "Field Safety Corrective Action"@en .
+# 
+# http://www.example.org/mdro#ImplantableDevice
+<http://www.example.org/mdro#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#MedicalDevice> .
+<http://www.example.org/mdro#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Device intended to be totally introduced into the human body."@en .
+<http://www.example.org/mdro#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device"@en .
+# 
+# http://www.example.org/mdro#InVitroDiagnostic
+<http://www.example.org/mdro#InVitroDiagnostic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#InVitroDiagnostic> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#MedicalDevice> .
+<http://www.example.org/mdro#InVitroDiagnostic> <http://www.w3.org/2000/01/rdf-schema#comment> "Reagents or systems intended for the examination of specimens derived from the human body."@en .
+<http://www.example.org/mdro#InVitroDiagnostic> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnostic"@en .
+# 
+# http://www.example.org/mdro#Incident
+<http://www.example.org/mdro#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.example.org/mdro#MedicalDevice> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/mdro#involvesDevice> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/mdro#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "Any malfunction or deterioration in the characteristics or performance of a device."@en .
+<http://www.example.org/mdro#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.example.org/mdro#Manufacturer
+<http://www.example.org/mdro#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Natural or legal person who manufactures or fully refurbishes a device."@en .
+<http://www.example.org/mdro#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer"@en .
+# 
+# http://www.example.org/mdro#MedicalDevice
+<http://www.example.org/mdro#MedicalDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.example.org/mdro#Manufacturer> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/mdro#hasManufacturer> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/mdro#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Any instrument, apparatus, appliance, software, implant, reagent, material or other article intended to be used for medical purposes."@en .
+<http://www.example.org/mdro#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Medical Device"@en .
+# 
+# http://www.example.org/mdro#NonEuropeanManufacturer
+<http://www.example.org/mdro#NonEuropeanManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#NonEuropeanManufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#Manufacturer> .
+<http://www.example.org/mdro#NonEuropeanManufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer established outside the European Union."@en .
+<http://www.example.org/mdro#NonEuropeanManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Non-European Manufacturer"@en .
+# 
+# http://www.example.org/mdro#NonSeriousIncident
+<http://www.example.org/mdro#NonSeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#NonSeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#Incident> .
+<http://www.example.org/mdro#NonSeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Non-Serious Incident"@en .
+# 
+# http://www.example.org/mdro#Recall
+<http://www.example.org/mdro#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#FSCA> .
+<http://www.example.org/mdro#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall"@en .
+# 
+# http://www.example.org/mdro#RiskClass
+<http://www.example.org/mdro#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory classification based on the risk level of the device."@en .
+<http://www.example.org/mdro#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class"@en .
+# 
+# http://www.example.org/mdro#SafetyNotice
+<http://www.example.org/mdro#SafetyNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#SafetyNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#FSCA> .
+<http://www.example.org/mdro#SafetyNotice> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Notice"@en .
+# 
+# http://www.example.org/mdro#SeriousIncident
+<http://www.example.org/mdro#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#Incident> .
+<http://www.example.org/mdro#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident"@en .
+# 
+# http://www.example.org/mdro#SoftwareAsMedicalDevice
+<http://www.example.org/mdro#SoftwareAsMedicalDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#SoftwareAsMedicalDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#MedicalDevice> .
+<http://www.example.org/mdro#SoftwareAsMedicalDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Software intended to be used for one or more medical purposes."@en .
+<http://www.example.org/mdro#SoftwareAsMedicalDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Software as Medical Device"@en .
+# 
+# http://www.example.org/mdro#SoftwareUpdate
+<http://www.example.org/mdro#SoftwareUpdate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#SoftwareUpdate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#FSCA> .
+<http://www.example.org/mdro#SoftwareUpdate> <http://www.w3.org/2000/01/rdf-schema#label> "Software Update"@en .
+# 
+# http://www.example.org/mdro#UserError
+<http://www.example.org/mdro#UserError> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdro#UserError> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdro#Incident> .
+<http://www.example.org/mdro#UserError> <http://www.w3.org/2000/01/rdf-schema#label> "User Error"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://dbpedia.org/resource/Medtronic
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2002/07/owl#sameAs> <http://www.example.org/mdro#MAN-001> .
+# 
+# http://www.example.org/mdro#MAN-001
+# 
+# http://dbpedia.org/resource/Medical_device#Classification
+<http://dbpedia.org/resource/Medical_device#Classification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Medical_device#Classification> <http://www.w3.org/2002/07/owl#sameAs> <http://www.example.org/mdro#ClassIII_Inst> .
+# 
+# http://www.example.org/mdro#ClassIII_Inst
+# 
+# http://www.example.org/mdro#ClassIII_Inst
+<http://www.example.org/mdro#ClassIII_Inst> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdro#ClassIII_Inst> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdro#ClassIII> .
+<http://www.example.org/mdro#ClassIII_Inst> <http://www.w3.org/2000/01/rdf-schema#label> "Class III Instance"@en .
+# 
+# http://www.example.org/mdro#DEV-001
+<http://www.example.org/mdro#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdro#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdro#ActiveDevice> .
+<http://www.example.org/mdro#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdro#ImplantableDevice> .
+<http://www.example.org/mdro#DEV-001> <http://www.example.org/mdro#hasManufacturer> <http://www.example.org/mdro#MAN-001> .
+<http://www.example.org/mdro#DEV-001> <http://www.example.org/mdro#isClassifiedAs> <http://www.example.org/mdro#ClassIII_Inst> .
+<http://www.example.org/mdro#DEV-001> <http://purl.org/dc/terms/identifier> "DEV-001" .
+<http://www.example.org/mdro#DEV-001> <http://purl.org/dc/terms/title> "HeartMate 3 LVAD" .
+<http://www.example.org/mdro#DEV-001> <http://www.w3.org/2000/01/rdf-schema#label> "HeartMate 3 Instance"@en .
+# 
+# http://www.example.org/mdro#FSCA-001
+<http://www.example.org/mdro#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdro#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdro#Recall> .
+<http://www.example.org/mdro#FSCA-001> <http://purl.org/dc/terms/identifier> "FSCA-001" .
+<http://www.example.org/mdro#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#label> "FSCA 001 Instance"@en .
+# 
+# http://www.example.org/mdro#INC-001
+<http://www.example.org/mdro#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdro#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdro#SeriousIncident> .
+<http://www.example.org/mdro#INC-001> <http://www.example.org/mdro#involvesDevice> <http://www.example.org/mdro#DEV-001> .
+<http://www.example.org/mdro#INC-001> <http://www.example.org/mdro#resultsInFSCA> <http://www.example.org/mdro#FSCA-001> .
+<http://www.example.org/mdro#INC-001> <http://purl.org/dc/terms/identifier> "INC-001" .
+<http://www.example.org/mdro#INC-001> <http://www.w3.org/2000/01/rdf-schema#label> "Incident 001 Instance"@en .
+# 
+# http://www.example.org/mdro#MAN-001
+<http://www.example.org/mdro#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdro#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdro#EuropeanManufacturer> .
+<http://www.example.org/mdro#MAN-001> <http://schema.org/addressCountry> "Ireland" .
+<http://www.example.org/mdro#MAN-001> <http://schema.org/name> "Medtronic plc" .
+<http://www.example.org/mdro#MAN-001> <http://www.w3.org/2000/01/rdf-schema#label> "Medtronic Instance"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<urn:swrl:var#i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid10 <http://www.w3.org/2003/11/swrl#body> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid12 .
+_:genid12 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#f> .
+_:genid12 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid12 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/mdro#resultsInFSCA> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid14 .
+_:genid14 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid14 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#SoftwareAsMedicalDevice> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid16 .
+_:genid16 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid16 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid16 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/mdro#involvesDevice> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid18 .
+_:genid18 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid18 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#Incident> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid10 <http://www.w3.org/2003/11/swrl#head> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid20 .
+_:genid20 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#f> .
+_:genid20 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#SoftwareUpdate> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid21 <http://www.w3.org/2003/11/swrl#body> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid23 .
+_:genid23 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#f> .
+_:genid23 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#Recall> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid25 .
+_:genid25 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#f> .
+_:genid25 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid25 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.example.org/mdro#resultsInFSCA> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid27 .
+_:genid27 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid27 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#Incident> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid21 <http://www.w3.org/2003/11/swrl#head> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid29 .
+_:genid29 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid29 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#SeriousIncident> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid3 <http://www.w3.org/2003/11/swrl#body> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid4 .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid5 .
+_:genid5 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid5 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#UserError> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid7 .
+_:genid7 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid7 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#Incident> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid3 <http://www.w3.org/2003/11/swrl#head> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid9 .
+_:genid9 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid9 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.example.org/mdro#NonSeriousIncident> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
